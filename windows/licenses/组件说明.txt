@@ -1,0 +1,10 @@
+拾影 1.2.0  Windows x64
+应用以独立文件使用以下组件，适用各自许可。可替换动态链接库和独立工具，保留为调试替换库所需的逆向工程权利。
+Python 3.13.16（PSF） https://www.python.org/downloads/release/python-31316/
+PySide6、shiboken6 和 Qt 6.10.3（LGPLv3） https://download.qt.io/archive/qt/6.10/6.10.3/
+Qt 的多媒体插件使用独立 FFmpeg 动态库 https://code.qt.io/cgit/qt/qtmultimedia.git/
+FFmpeg 9.1 essentials（GPLv3） https://www.gyan.dev/ffmpeg/builds/  https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz
+yt-dlp 2026.12.12 https://github.com/yt-dlp/yt-dlp
+youtube-dl https://github.com/ytdl-org/youtube-dl
+平台图标来自 Simple Icons https://simpleicons.org/ ，商标属于各自权利人。
+更多组件许可见程序目录的 LICENSE.txt、vendor 和本文件夹。
